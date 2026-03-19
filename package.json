@@ -1,0 +1,12 @@
+{
+  "name": "edumaster-pro-root",
+  "version": "1.0.0",
+  "scripts": {
+    "frontend:dev": "npm run dev --prefix frontend",
+    "frontend:build": "npm run build --prefix frontend",
+    "app:build": "npm run app:build --prefix frontend",
+    "cap:open": "npm run cap:open --prefix frontend",
+    "backend:run": "uvicorn backend.app.main:app --reload --port 8000 --host 0.0.0.0",
+    "ai:run": "uvicorn ai-modules.doubt-solver.main:app --reload --port 8001 --host 0.0.0.0"
+  }
+}

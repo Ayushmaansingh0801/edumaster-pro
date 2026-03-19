@@ -1,0 +1,34 @@
+# Node.js
+node_modules/
+dist/
+build/
+.npm
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+env/
+venv/
+.env
+
+# Android
+.idea/
+.gradle/
+local.properties
+*.apk
+*.aar
+*.jks
+captures/
+
+# IDE
+.vscode/
+.trae/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
